@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proinventie — พื้นที่ทำงาน AI ที่ทำงานแทนคุณ</title>
+    <meta name="description" content="Proinventie คือพื้นที่ทำงานเดียวที่รวมเอกสาร โปรเจกต์ ฐานความรู้ และ AI เอเจนต์ไว้ด้วยกัน">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header id="site-header">
+    <div class="nav-left">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="M4 5.5 17.5 4v15.2L4 20.5V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M8 9v7l5.5-6.2V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </span>
+            Proinventie
+        </a>
+    </div>
+
+    <nav class="nav-center" aria-label="เมนูหลัก">
+        <div class="nav-item">
+            <button type="button" aria-expanded="false">
+                ผลิตภัณฑ์
+                <svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="dropdown">
+                <a class="dd-item" href="product.html">
+                    <span class="dd-ico">📄</span>
+                    <span>
+                        <span class="dd-title">เอกสารและวิกิ</span>
+                        <span class="dd-desc">รวมความรู้ทั้งองค์กรไว้ที่เดียว</span>
+                    </span>
+                </a>
+                <a class="dd-item" href="product.html">
+                    <span class="dd-ico">✨</span>
+                    <span>
+                        <span class="dd-title">Proinventie AI</span>
+                        <span class="dd-desc">ค้นหาคำตอบพร้อมแหล่งอ้างอิง</span>
+                    </span>
+                </a>
+                <a class="dd-item" href="product.html">
+                    <span class="dd-ico">🤖</span>
+                    <span>
+                        <span class="dd-title">เอเจนต์อัตโนมัติ</span>
+                        <span class="dd-desc">ให้งานเดินต่อได้ตลอด 24/7</span>
+                    </span>
+                </a>
+                <a class="dd-item" href="product.html">
+                    <span class="dd-ico">🗂️</span>
+                    <span>
+                        <span class="dd-title">โปรเจกต์และงาน</span>
+                        <span class="dd-desc">ติดตามงานทุกชิ้นในมุมมองเดียว</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="nav-item">
+            <button type="button" aria-expanded="false">
+                แหล่งข้อมูล
+                <svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="dropdown">
+                <a class="dd-item" href="#stories">
+                    <span class="dd-ico">💬</span>
+                    <span>
+                        <span class="dd-title">เรื่องราวลูกค้า</span>
+                        <span class="dd-desc">ทีมที่เติบโตไปกับ Proinventie</span>
+                    </span>
+                </a>
+                <a class="dd-item" href="#">
+                    <span class="dd-ico">🔌</span>
+                    <span>
+                        <span class="dd-title">การเชื่อมต่อ</span>
+                        <span class="dd-desc">ต่อกับเครื่องมือที่ทีมใช้อยู่</span>
+                    </span>
+                </a>
+                <a class="dd-item" href="#">
+                    <span class="dd-ico">🎓</span>
+                    <span>
+                        <span class="dd-title">ศูนย์ช่วยเหลือ</span>
+                        <span class="dd-desc">คู่มือ บทเรียน และคำถามที่พบบ่อย</span>
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="pricing.html">ราคา</a>
+            <a href="#cta">ขอชมเดโม</a>
+        </div>
+    </nav>
+
+    <div class="nav-right">
+        <a href="#" class="btn btn-ghost desktop-only">เข้าสู่ระบบ</a>
+        <a href="#cta" class="btn btn-primary">เริ่มใช้ฟรี</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="เปิดเมนู" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+    <a href="product.html">ผลิตภัณฑ์</a>
+    <a href="#features">แหล่งข้อมูล</a>
+    <a href="pricing.html">ราคา</a>
+    <a href="#cta">ขอชมเดโม</a>
+    <div class="mm-actions">
+        <a href="#" class="btn btn-secondary">เข้าสู่ระบบ</a>
+        <a href="#cta" class="btn btn-primary">เริ่มใช้ฟรี</a>
+    </div>
+</div>
+
+<main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h1>
+                    <span class="line">ที่ซึ่งทีมและเอเจนต์</span>
+                    <span class="line">
+                        <span class="rotator" id="rotator">
+                            <span class="dot"></span>
+                            <span class="word" id="rotWord">สร้าง</span>
+                        </span>
+                        ไปด้วยกัน
+                    </span>
+                </h1>
+                <p class="subtitle">รวบรวมบริบท ค้นหาคำตอบ และให้งานซ้ำ ๆ ทำงานเองอัตโนมัติ ด้วย AI ที่ออกแบบมาเพื่อทีมของคุณ</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-primary btn-lg">เริ่มใช้ Proinventie ฟรี</a>
+                    <a href="#cta" class="btn btn-secondary btn-lg">ขอชมเดโม</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- App mockup -->
+        <div class="mockup-wrap">
+            <div class="mockup">
+                <div class="mk-chrome">
+                    <div class="mk-dots"><i></i><i></i><i></i></div>
+                    <div class="mk-tab">Proinventie HQ</div>
+                </div>
+                <div class="mk-body">
+                    <aside class="mk-side">
+                        <div class="mk-ws"><span class="av">P</span> Proinventie HQ</div>
+                        <div class="mk-search">
+                            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.6" stroke="currentColor" stroke-width="1.6"/><path d="m10.6 10.6 3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+                            ค้นหา
+                        </div>
+                        <ul class="mk-nav">
+                            <li class="active">🏠 หน้าแรก</li>
+                            <li>📥 กล่องข้อความ</li>
+                            <li>✨ ถาม AI</li>
+                        </ul>
+                        <div class="mk-label">พื้นที่ทำงาน</div>
+                        <ul class="mk-nav">
+                            <li>📊 แผนงานผลิตภัณฑ์</li>
+                            <li>🧭 คู่มือทีมวิศวกรรม</li>
+                            <li>🗓️ ประชุมประจำสัปดาห์</li>
+                            <li>💡 คลังไอเดีย</li>
+                            <li>🔒 นโยบายความปลอดภัย</li>
+                        </ul>
+                    </aside>
+
+                    <div class="mk-main">
+                        <div class="mk-cover"></div>
+                        <div class="mk-title">🚀 แผนงานผลิตภัณฑ์ Q3</div>
+                        <div class="mk-meta">
+                            <div><span>ผู้ดูแล</span><span>ฝ่ายผลิตภัณฑ์</span></div>
+                            <div><span>สถานะ</span><span><span class="tag green">กำลังดำเนินการ</span></span></div>
+                            <div><span>อัปเดตล่าสุด</span><span>เมื่อ 2 ชั่วโมงที่แล้ว</span></div>
+                        </div>
+                        <div class="mk-table">
+                            <div class="mk-row head"><span>งาน</span><span>สถานะ</span><span>ผู้รับผิดชอบ</span></div>
+                            <div class="mk-row"><span>ออกแบบหน้าแรกใหม่</span><span><span class="tag blue">รีวิว</span></span><span>ณัฐ</span></div>
+                            <div class="mk-row"><span>ระบบค้นหาด้วย AI</span><span><span class="tag green">เสร็จแล้ว</span></span><span>พิม</span></div>
+                            <div class="mk-row"><span>เชื่อมต่อ API ลูกค้า</span><span><span class="tag orange">กำลังทำ</span></span><span>ต้น</span></div>
+                            <div class="mk-row"><span>รายงานสรุปอัตโนมัติ</span><span><span class="tag">รอคิว</span></span><span>เอเจนต์</span></div>
+                        </div>
+
+                        <div class="mk-ai">
+                            <div class="ai-head"><span class="ai-avatar"></span> Proinventie AI</div>
+                            <p>สรุปความคืบหน้าสัปดาห์นี้: ปิดงานไปแล้ว 12 รายการ เหลือ 3 รายการที่ติดบล็อก</p>
+                            <div class="ai-input"><span>ถามอะไรก็ได้…</span><span>⌘K</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TRUST BAR ================= -->
+    <div class="trust">
+        <p class="trust-caption">ได้รับความไว้วางใจจากทีมกว่า 4,000 ทีมทั่วภูมิภาค</p>
+        <div class="marquee">
+            <div class="marquee-track" id="logoTrack">
+                <span class="logo-item">Acme Corp</span>
+                <span class="logo-item">Northwind</span>
+                <span class="logo-item">Lumen Labs</span>
+                <span class="logo-item">Vertex</span>
+                <span class="logo-item">Blueprint</span>
+                <span class="logo-item">Kinfolk</span>
+                <span class="logo-item">Orbit</span>
+                <span class="logo-item">Sundara</span>
+                <span class="logo-item">Meridian</span>
+                <span class="logo-item">Harbor</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FEATURES ================= -->
+    <section id="features">
+        <div class="container">
+            <div class="section-head reveal">
+                <div>
+                    <h2>AI ที่อยู่ตรงที่ทีมคุณทำงาน</h2>
+                </div>
+                <a href="product.html" class="link-arrow">ดูความสามารถทั้งหมด →</a>
+            </div>
+
+            <div class="grid-3">
+                <article class="feature-card reveal">
+                    <div class="fc-visual">
+                        <span class="fc-chip">📄 บันทึกการประชุม</span>
+                        <div class="fc-line" style="width:88%"></div>
+                        <div class="fc-line" style="width:64%"></div>
+                        <span class="fc-chip">🧭 คู่มือทีม</span>
+                        <div class="fc-line" style="width:76%"></div>
+                        <div class="fc-line" style="width:48%"></div>
+                        <span class="fc-chip">💡 คลังไอเดีย</span>
+                    </div>
+                    <h3>รวบรวมความรู้</h3>
+                    <p>นำเอกสาร ข้อมูล และบทสนทนาทั้งหมดมาไว้ในระบบเดียวที่ค้นหาได้จริง</p>
+                    <a href="product.html" class="fc-link">เรียนรู้เพิ่มเติม <span class="arrow">→</span></a>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="fc-visual">
+                        <span class="fc-chip" style="margin-left:auto">นโยบายลาพักร้อนเป็นอย่างไร?</span>
+                        <div class="fc-line" style="width:92%"></div>
+                        <div class="fc-line" style="width:80%"></div>
+                        <div class="fc-line" style="width:58%"></div>
+                        <span class="fc-chip">🔗 อ้างอิง: คู่มือพนักงาน</span>
+                        <span class="fc-chip">🔗 อ้างอิง: นโยบาย HR</span>
+                    </div>
+                    <h3>ค้นหาคำตอบ</h3>
+                    <p>ถามด้วยภาษาธรรมดา แล้วได้คำตอบทันทีพร้อมแหล่งอ้างอิงที่ตรวจสอบย้อนกลับได้</p>
+                    <a href="product.html" class="fc-link">เรียนรู้เพิ่มเติม <span class="arrow">→</span></a>
+                </article>
+
+                <article class="feature-card reveal">
+                    <div class="fc-visual">
+                        <span class="fc-chip">⚡ ทริกเกอร์: มีทิกเก็ตใหม่</span>
+                        <div class="fc-line" style="width:70%"></div>
+                        <span class="fc-chip">🤖 เอเจนต์: จัดหมวดหมู่</span>
+                        <div class="fc-line" style="width:84%"></div>
+                        <span class="fc-chip">✅ ส่งต่อทีมที่เกี่ยวข้อง</span>
+                        <div class="fc-line" style="width:52%"></div>
+                    </div>
+                    <h3>ทำงานซ้ำ ๆ อัตโนมัติ</h3>
+                    <p>ให้เอเจนต์รับงานประจำไปทำต่อ ทีมจะได้โฟกัสกับงานที่สร้างผลกระทบจริง</p>
+                    <a href="product.html" class="fc-link">เรียนรู้เพิ่มเติม <span class="arrow">→</span></a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= USE CASES RAIL ================= -->
+    <section class="section-soft">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2>ดูสิ่งที่ Proinventie ทำได้</h2>
+            </div>
+        </div>
+        <div class="rail-wrap">
+            <div class="rail">
+                <a class="use-card" href="product.html">
+                    <div class="uc-visual v1">
+                        <div class="uc-bubble me">ช่วยจัดกลุ่มฟีดแบ็กสัปดาห์นี้</div>
+                        <div class="uc-bubble">พบ 3 ธีมหลัก: ความเร็ว การนำเข้าข้อมูล และการแจ้งเตือน</div>
+                        <div class="uc-bubble">สร้างทิกเก็ตให้แล้ว 8 รายการ</div>
+                    </div>
+                    <div class="uc-foot">คัดกรองฟีดแบ็กผลิตภัณฑ์ <span class="arrow">→</span></div>
+                </a>
+
+                <a class="use-card" href="product.html">
+                    <div class="uc-visual v2">
+                        <div class="uc-bubble">🎫 ทิกเก็ต #2841 — ล็อกอินไม่ได้</div>
+                        <div class="uc-bubble me">ร่างคำตอบให้หน่อย</div>
+                        <div class="uc-bubble">ร่างเสร็จแล้ว พร้อมลิงก์คู่มือรีเซ็ตรหัสผ่าน</div>
+                    </div>
+                    <div class="uc-foot">ปิดทิกเก็ตซัพพอร์ตในแชต <span class="arrow">→</span></div>
+                </a>
+
+                <a class="use-card" href="product.html">
+                    <div class="uc-visual v3">
+                        <div class="uc-bubble">🔔 แจ้งเตือน: สิทธิ์เข้าถึงผิดปกติ</div>
+                        <div class="uc-bubble">เทียบกับ Playbook แล้ว — ระดับความรุนแรง: กลาง</div>
+                        <div class="uc-bubble me">แจ้งทีมความปลอดภัย</div>
+                    </div>
+                    <div class="uc-foot">ตอบสนองการแจ้งเตือนได้เร็วขึ้น <span class="arrow">→</span></div>
+                </a>
+
+                <a class="use-card" href="product.html">
+                    <div class="uc-visual v4">
+                        <div class="uc-bubble">📊 รายงานประจำสัปดาห์ — อัตโนมัติ</div>
+                        <div class="uc-bubble">ปิดงาน 24 · ค้าง 5 · เสี่ยงล่าช้า 2</div>
+                        <div class="uc-bubble">ส่งเข้าช่องทีมทุกวันศุกร์ 17:00</div>
+                    </div>
+                    <div class="uc-foot">สรุปรายงานอัตโนมัติ <span class="arrow">→</span></div>
+                </a>
+
+                <a class="use-card" href="product.html">
+                    <div class="uc-visual v5">
+                        <div class="uc-bubble me">สร้างเอเจนต์ตรวจรีวิวโค้ด</div>
+                        <div class="uc-bubble">กำหนดกติกาและสิทธิ์เข้าถึงแล้ว</div>
+                        <div class="uc-bubble">พร้อมใช้งานกับทั้งทีม</div>
+                    </div>
+                    <div class="uc-foot">สร้างเครื่องมือของทีมเอง <span class="arrow">→</span></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section id="stories">
+        <div class="container">
+            <div class="section-head reveal">
+                <h2>ทีมที่ส่งงานได้จริงเลือกใช้</h2>
+                <a href="#" class="link-arrow">อ่านเรื่องราวลูกค้า →</a>
+            </div>
+            <div class="grid-3">
+                <figure class="quote-card reveal">
+                    <blockquote>“การใช้เครื่องมือที่มี AI อยู่ในเนื้องานตั้งแต่ต้น ทำให้ทีมเล็ก ๆ ของเราส่งงานได้เท่าทีมที่ใหญ่กว่าหลายเท่า”</blockquote>
+                    <figcaption class="q-person">
+                        <span class="q-avatar">ธ</span>
+                        <span>
+                            <span class="q-name">ธนกฤต ศรีวิไล</span><br>
+                            <span class="q-role">ผู้ร่วมก่อตั้งและซีอีโอ</span>
+                        </span>
+                    </figcaption>
+                </figure>
+
+                <figure class="quote-card reveal">
+                    <blockquote>“ดีไซน์ที่คิดมาอย่างดีช่วยให้การทำงานร่วมกันและการตัดสินใจเร็วขึ้นมาก เราส่งมอบคุณค่าให้ลูกค้าได้ไวขึ้น”</blockquote>
+                    <figcaption class="q-person">
+                        <span class="q-avatar">ร</span>
+                        <span>
+                            <span class="q-name">รวิสรา จันทโรจน์</span><br>
+                            <span class="q-role">ผู้อำนวยการอาวุโสฝ่ายออกแบบ</span>
+                        </span>
+                    </figcaption>
+                </figure>
+
+                <figure class="quote-card reveal">
+                    <blockquote>“เอเจนต์แบบกำหนดเองทำให้ทีมเราไม่ได้แค่ทำงานกับ AI แต่สร้างเครื่องมือที่ทำงานแทนพวกเขาได้เลย”</blockquote>
+                    <figcaption class="q-person">
+                        <span class="q-avatar">ก</span>
+                        <span>
+                            <span class="q-name">กันตพงศ์ อารีวงศ์</span><br>
+                            <span class="q-role">หัวหน้าฝ่ายปฏิบัติการ</span>
+                        </span>
+                    </figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= STATS MARQUEE ================= -->
+    <div class="stats">
+        <div class="marquee">
+            <div class="marquee-track reverse" id="statTrack">
+                <span class="stat-item">ฐานความรู้อันดับ 1 ต่อเนื่อง 3 ปี</span>
+                <span class="stat-item">ผู้ใช้งานกว่า 100 ล้านคนใน 50 ประเทศ</span>
+                <span class="stat-item">สตาร์ทอัพชั้นนำกว่า 50% เลือกใช้</span>
+                <span class="stat-item">คอมมูนิตี้กว่า 1.4 ล้านคน</span>
+                <span class="stat-item">องค์กรขนาดใหญ่ 62% ใช้งานอยู่</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= FINAL CTA ================= -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <h2>เริ่มต้นวันนี้เลย</h2>
+            <div class="cta-actions">
+                <a href="#" class="btn btn-primary btn-lg">เริ่มใช้ Proinventie ฟรี</a>
+                <a href="#" class="btn btn-secondary btn-lg">ขอชมเดโม</a>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                            <path d="M4 5.5 17.5 4v15.2L4 20.5V5.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                            <path d="M8 9v7l5.5-6.2V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+                    Proinventie
+                </a>
+                <div class="social">
+                    <a href="#" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 2H21l-6.6 7.6L22 22h-6.2l-4.8-6.3L5.4 22H2.6l7-8.1L2 2h6.4l4.4 5.8L18.2 2Zm-1 18.3h1.6L7.9 3.6H6.2l11 16.7Z"/></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6h.05c.53-.95 1.83-1.95 3.77-1.95C21.4 9.15 22 11.3 22 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3s-2.3 1.57-2.3 3.2V21h-4V9.5Z"/></svg></a>
+                    <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M21.6 7.2s-.2-1.4-.8-2c-.75-.8-1.6-.8-2-.85C16 4.1 12 4.1 12 4.1h-.01s-4 0-6.8.25c-.4.05-1.25.05-2 .85-.6.6-.8 2-.8 2S2.2 8.85 2.2 10.5v1.55c0 1.65.2 3.3.2 3.3s.2 1.4.8 2c.75.8 1.75.77 2.2.85 1.6.15 6.8.2 6.8.2s4 0 6.8-.26c.4-.05 1.25-.05 2-.85.6-.6.8-2 .8-2s.2-1.65.2-3.3V10.5c0-1.65-.2-3.3-.2-3.3ZM9.95 14.2V8.85l5.15 2.68-5.15 2.67Z"/></svg></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>ผลิตภัณฑ์</h4>
+                <ul>
+                    <li><a href="product.html">ฟีเจอร์</a></li>
+                    <li><a href="#">มีอะไรใหม่</a></li>
+                    <li><a href="#">Proinventie AI</a></li>
+                    <li><a href="pricing.html">ราคา</a></li>
+                    <li><a href="#cta">ขอชมเดโม</a></li>
+                    <li><a href="#">ดาวน์โหลด</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>แหล่งข้อมูล</h4>
+                <ul>
+                    <li><a href="#stories">เรื่องราวลูกค้า</a></li>
+                    <li><a href="#">การเชื่อมต่อ</a></li>
+                    <li><a href="#">มาร์เก็ตเพลส</a></li>
+                    <li><a href="#">ศูนย์ช่วยเหลือ</a></li>
+                    <li><a href="#">Academy</a></li>
+                    <li><a href="#">คอมมูนิตี้</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>บริษัท</h4>
+                <ul>
+                    <li><a href="#">เกี่ยวกับเรา</a></li>
+                    <li><a href="#">ร่วมงานกับเรา</a></li>
+                    <li><a href="#">ความปลอดภัย</a></li>
+                    <li><a href="#">สถานะระบบ</a></li>
+                    <li><a href="#">ข้อกำหนดและความเป็นส่วนตัว</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Proinventie สำหรับ</h4>
+                <ul>
+                    <li><a href="#">องค์กรขนาดใหญ่</a></li>
+                    <li><a href="#">ธุรกิจขนาดเล็ก</a></li>
+                    <li><a href="#">สตาร์ทอัพ</a></li>
+                    <li><a href="#">นักพัฒนา</a></li>
+                    <li><a href="product.html">ดูเพิ่มเติม →</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Proinventie Co., Ltd.</span>
+            <div class="fb-links">
+                <a href="#">ไทย (TH)</a>
+                <a href="#">ตั้งค่าคุกกี้</a>
+                <a href="#">สิทธิความเป็นส่วนตัวของคุณ</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script>
+(function () {
+    "use strict";
+
+    /* ---------- Sticky header border ---------- */
+    var header = document.getElementById("site-header");
+    function onScroll() {
+        header.classList.toggle("is-scrolled", window.scrollY > 8);
+    }
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+
+    /* ---------- Mobile menu ---------- */
+    var toggle = document.getElementById("navToggle");
+    var menu = document.getElementById("mobileMenu");
+    toggle.addEventListener("click", function () {
+        var open = menu.classList.toggle("open");
+        toggle.setAttribute("aria-expanded", String(open));
+        document.body.style.overflow = open ? "hidden" : "";
+    });
+    menu.addEventListener("click", function (e) {
+        if (e.target.tagName === "A") {
+            menu.classList.remove("open");
+            toggle.setAttribute("aria-expanded", "false");
+            document.body.style.overflow = "";
+        }
+    });
+
+    /* ---------- Hero rotating word ---------- */
+    var words = [
+        { text: "สร้าง", bg: "#ffddb8", dot: "#e07b39" },
+        { text: "ส่งมอบ", bg: "#cfe3f7", dot: "#2b7fd4" },
+        { text: "เติบโต", bg: "#cfe9d8", dot: "#3f9b6a" },
+        { text: "คิดค้น", bg: "#e2dcf5", dot: "#7b62d4" }
+    ];
+    var rot = document.getElementById("rotator");
+    var rotWord = document.getElementById("rotWord");
+    var dot = rot.querySelector(".dot");
+    var i = 0;
+
+    function measure(text) {
+        var probe = document.createElement("span");
+        probe.textContent = text;
+        probe.style.cssText =
+            "position:absolute;visibility:hidden;white-space:nowrap;font:" +
+            getComputedStyle(rotWord).font;
+        document.body.appendChild(probe);
+        var w = probe.getBoundingClientRect().width;
+        probe.remove();
+        return w;
+    }
+
+    function lockWidth(text) {
+        var style = getComputedStyle(rot);
+        var extra =
+            parseFloat(style.paddingLeft) +
+            parseFloat(style.paddingRight) +
+            dot.getBoundingClientRect().width +
+            parseFloat(style.gap || 0);
+        rot.style.width = measure(text) + extra + 2 + "px";
+    }
+
+    lockWidth(words[0].text);
+    window.addEventListener("resize", function () {
+        lockWidth(words[i].text);
+    });
+
+    setInterval(function () {
+        rotWord.classList.remove("in");
+        rotWord.classList.add("out");
+        setTimeout(function () {
+            i = (i + 1) % words.length;
+            rotWord.textContent = words[i].text;
+            rot.style.background = words[i].bg;
+            dot.style.background = words[i].dot;
+            lockWidth(words[i].text);
+            rotWord.classList.remove("out");
+            rotWord.classList.add("in");
+        }, 280);
+    }, 2600);
+
+    /* ---------- Seamless marquees ---------- */
+    ["logoTrack", "statTrack"].forEach(function (id) {
+        var track = document.getElementById(id);
+        if (!track) return;
+        track.innerHTML += track.innerHTML;
+    });
+
+    /* ---------- Reveal on scroll ---------- */
+    var io = new IntersectionObserver(
+        function (entries) {
+            entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    io.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach(function (el, idx) {
+        el.style.transitionDelay = (idx % 3) * 80 + "ms";
+        io.observe(el);
+    });
+})();
+</script>
+
+</body>
+</html>
